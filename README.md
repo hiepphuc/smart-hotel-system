@@ -5,7 +5,7 @@
 ## Cấu trúc
 
 - `backend/`: Django REST Framework
-- `mobile/`: React Native (Expo)
+- `frontend/`: React Native (Expo)
 
 ## Thành viên
 
